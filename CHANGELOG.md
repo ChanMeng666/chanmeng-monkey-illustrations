@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- `AGENTS.md` (read by any coding agent; `.claude/CLAUDE.md` imports it): the repo's rules and a
+  "Cloud sessions" section with setup, env var names and what stays owner-gated.
+
 ## [0.1.0] - 2026-11-04
 
 ### Added
